@@ -4,7 +4,7 @@ import threading
 import os
 
 # 鳴き声ファイル名
-SOUND_FILE = 'kaeru.mp3'
+SOUND_FILE = 'kaeru.mp3.mp3'
 
 # 音声再生の初期化
 def init_sound():
